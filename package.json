@@ -1,0 +1,31 @@
+{
+  "name": "ta_veeb_markpart",
+  "version": "0.0.1",
+  "description": "tarkvaraarenduse projekt",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://MarkusParts@github.com/MarkusParts/TA_veeb.git"
+  },
+  "keywords": [
+    "Õppetöö",
+    "node.js",
+    "express.js",
+    "javascript",
+    "Tallina",
+    "Ülikool",
+    "TLU"
+  ],
+  "author": "Markis Parts",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MarkusParts/TA_veeb/issues"
+  },
+  "homepage": "https://github.com/MarkusParts/TA_veeb#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
